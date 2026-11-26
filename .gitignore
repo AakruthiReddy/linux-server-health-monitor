@@ -1,0 +1,15 @@
+
+# Generated monitoring logs
+logs/*.log
+
+# Keep the logs directory in Git
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
